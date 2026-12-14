@@ -2,7 +2,7 @@
 
 I'm a Senior Product Manager on Microsoft Power BI Core AI. This is a collection of the product announcements I've written and the talks I've given, covering agentic AI, report authoring, maps, and Power BI Desktop experiences.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/-harleen-kaur) · 📌 [ClickHouse Cloud onboarding teardown](https://github.com/IamHarleenK/clickhouse-onboarding-teardown)
+🔗 [LinkedIn](https://www.linkedin.com/in/-harleen-kaur) 
 
 > The posts are linked rather than copied. Each link opens the original article on its official site.
 
